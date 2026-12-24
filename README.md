@@ -25,7 +25,7 @@ The project aims to cover the whole Software Development Life Cycle (SDLC). That
 
 Happy DevOpsing ♾️
 
-## Before you start
+## Before you start..
 
 Here is a pre-start checklist:
 
@@ -53,3 +53,4 @@ Here is a pre-start checklist:
 ## Implementation
 
 ** ADD YOUR IMPLEMENTATION DOCUMENTATION HERE **
+## Updated on branch: setup-project.
